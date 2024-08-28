@@ -69,6 +69,7 @@ Prior Knowledge:
 
 
 Project Structure:
+
 ![image](https://github.com/user-attachments/assets/6c8faf58-0fa4-4b81-b4de-8a6af5fa80b3)
 
 
@@ -115,11 +116,13 @@ Activity 2.1: Generate Gemini API
 ●	Now click on “Create API key”. (Refer the below images)
 ●	Copy the API key.
 
+
 ![image](https://github.com/user-attachments/assets/b87d4cdd-391f-4f00-9cb9-703618db7d36)
 
 ![image](https://github.com/user-attachments/assets/3d041607-84f0-48ac-be67-f9f2d40e3914)
 
 Milestone 3: Interfacing with pre-trained Model
+
 ![image](https://github.com/user-attachments/assets/d4fb117f-5e97-40f3-8281-631e09361a53)
 
 ●	Streamlit (streamlit): Web application framework for building interactive web apps.
@@ -129,6 +132,7 @@ Milestone 3: Interfacing with pre-trained Model
 
 
 Activity 3.1: Add the Google API Key to the code
+
 ![image](https://github.com/user-attachments/assets/4d24cacd-d493-4dc5-996b-98ab252dbb08)
  
 ●	Paste your API KEY 
@@ -136,6 +140,7 @@ Activity 3.1: Add the Google API Key to the code
 ●	Adding the API key to the code is a critical configuration step that enables the application to make authenticated requests to Google’s AI services.
 
 Activity 3.2: Print list of available models
+
 ![image](https://github.com/user-attachments/assets/63a19080-bd7e-419d-af64-9cccb90e4920)
  
 ●	Use genai.list_models() to list available models and verify connectivity.
@@ -161,6 +166,7 @@ Activity 3.3: Initialize the Google Generative AI model
 Milestone 4: Define Prompt Templates
 
 Activity 4.1: Create prompt template for differential diagnosis
+
 ![image](https://github.com/user-attachments/assets/30fdf3f8-f10e-40ff-9f8d-45444d09c646)
 
 ●	This activity involves defining a template for generating differential diagnosis lists. 
@@ -172,6 +178,7 @@ Activity 4.1: Create prompt template for differential diagnosis
 Milestone 5: Collect User Inputs
 
 Activity 5.1: Collect diagnostic support input from the user
+
 ![image](https://github.com/user-attachments/assets/b8e6c359-773b-4b0c-a1eb-52a230d4f9e9)
 
 ●	This activity involves creating a form in Streamlit for users to input patient symptoms, medical history, and test results. 
@@ -187,6 +194,7 @@ Activity 5.1: Collect diagnostic support input from the user
 Milestone 6: Generate AI Responses
 
 Activity 6.1: Generate a differential diagnosis list
+
 ![image](https://github.com/user-attachments/assets/7861fe5b-066a-4302-8a77-d18006240dfb)
 
 ●	This activity involves using the AI model to generate a list of possible diagnoses, that match the patient's diagnosis, disease stage, and treatment history based on the input data. 
@@ -245,6 +253,7 @@ Input 1
 ![image](https://github.com/user-attachments/assets/5db17c41-6689-4a62-bd12-1b5dd1072fc2)
 
  Input 2
+
 ![image](https://github.com/user-attachments/assets/dc68fde1-10c9-4c76-96db-9d061b5964b2)
 
 ![image](https://github.com/user-attachments/assets/258673b6-7b24-4642-9c76-21da51c8a19c)
