@@ -15,6 +15,7 @@ Scenario 3: Clinical Trial Matching
 Clinical trials play a vital role in medical advancements. However, matching patients with suitable trials can be a cumbersome process. PrognosisAI streamlines this by acting as a clinical trial matching platform.  Patients can input their medical information, and the AI tool identifies ongoing trials that align with their specific condition. This facilitates patient participation in relevant research endeavors, accelerating medical breakthroughs and offering potential treatment options not yet widely available.
 
 Architecture:
+
 ![image](https://github.com/user-attachments/assets/4f76ecff-c1e7-4568-866f-6abf6c83c956)
 
  
