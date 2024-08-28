@@ -1,6 +1,6 @@
-The Future of Diagnostic Solutions with Gemini
+# The Future of Diagnostic Solutions with Gemini
 
-A revolutionary generative AI project designed to assist healthcare professionals in the diagnosis and treatment of patients. This industry-ready platform leverages advanced machine learning algorithms trained on vast medical datasets to provide real-time insights and improve clinical decision-making.
+> A revolutionary generative AI project designed to assist healthcare professionals in the diagnosis and treatment of patients. This industry-ready platform leverages advanced machine learning algorithms trained on vast medical datasets to provide real-time insights and improve clinical decision-making.
 
 Scenario 1: Enhanced Diagnostic Support
 
