@@ -14,11 +14,8 @@ Scenario 3: Clinical Trial Matching
 
 Clinical trials play a vital role in medical advancements. However, matching patients with suitable trials can be a cumbersome process. PrognosisAI streamlines this by acting as a clinical trial matching platform.  Patients can input their medical information, and the AI tool identifies ongoing trials that align with their specific condition. This facilitates patient participation in relevant research endeavors, accelerating medical breakthroughs and offering potential treatment options not yet widely available.
 
-
-
-
-
 Architecture:
+![image](https://github.com/user-attachments/assets/4f76ecff-c1e7-4568-866f-6abf6c83c956)
 
  
 
@@ -62,7 +59,8 @@ To accomplish this, we have to complete all the activities listed below,
 Prior Knowledge:
  You must have prior knowledge of the following topics to complete this project.
 
-●	LLM & Google GenAI: https://cloud.google.com/vertex-ai/docs/generative-ai/learn-resources
+●	LLM & Google GenAI: https://cloud.google.com/vertex-ai/docs/generative-ai/learn- 
+ resources
 ●	Streamlit: Create interactive web applications. https://docs.streamlit.io/
 ●	Google Generative AI: https://ai.google.dev/gemini-api/cookbook
 ●	Langchain: https://python.langchain.com/v0.1/docs/get_started/introduction/
@@ -70,6 +68,8 @@ Prior Knowledge:
 
 
 Project Structure:
+![image](https://github.com/user-attachments/assets/6c8faf58-0fa4-4b81-b4de-8a6af5fa80b3)
+
 
 Create the Project folder which contains files as shown below
 
@@ -85,23 +85,21 @@ Activity  1.1: Install necessary libraries for the project
 ●	Firstly install the libraries present in the requirement.txt file
 
  
-
+![image](https://github.com/user-attachments/assets/7fe3992e-0cfd-4030-8ecc-1285ce401065)
 
 
 pip install -r requirements.txt
- 
+![image](https://github.com/user-attachments/assets/14652c0b-f0f8-4052-8831-2a7aa3bfe04b)
+
 
 pip install --upgrade --quiet langchain-google-genai
-
- 
+![image](https://github.com/user-attachments/assets/ceb357d2-5e36-44ea-ac72-578debe6c6e1)
 
 pip install -q -U google-generativeai
+![image](https://github.com/user-attachments/assets/8c2ee0b1-e698-4eda-952b-ead11743d997)
 
- 
-
-
-●	We are building a Streamlit application in which we will use Python script app.py for scripting.
-●	The requirements.txt file contains all the libraries required for the project.
+● We are building a Streamlit application in which we will use Python script app.py for scripting.
+● The requirements.txt file contains all the libraries required for the project.
 
 
 Milestone 2: Setting Up Google API Key
@@ -116,19 +114,12 @@ Activity 2.1: Generate Gemini API
 ●	Now click on “Create API key”. (Refer the below images)
 ●	Copy the API key.
 
+![image](https://github.com/user-attachments/assets/b87d4cdd-391f-4f00-9cb9-703618db7d36)
 
-
- 
-
- 
-
-
-
-
+![image](https://github.com/user-attachments/assets/3d041607-84f0-48ac-be67-f9f2d40e3914)
 
 Milestone 3: Interfacing with pre-trained Model
-
- 
+![image](https://github.com/user-attachments/assets/d4fb117f-5e97-40f3-8281-631e09361a53)
 
 ●	Streamlit (streamlit): Web application framework for building interactive web apps.
 ●	Google Generative AI (google.generativeai): Google's API for accessing generative AI models.
@@ -137,15 +128,14 @@ Milestone 3: Interfacing with pre-trained Model
 
 
 Activity 3.1: Add the Google API Key to the code
-
+![image](https://github.com/user-attachments/assets/4d24cacd-d493-4dc5-996b-98ab252dbb08)
  
 ●	Paste your API KEY 
 ●	The code is now configured to authenticate with Google's Generative AI services using the API key.
 ●	Adding the API key to the code is a critical configuration step that enables the application to make authenticated requests to Google’s AI services.
 
 Activity 3.2: Print list of available models
-
-
+![image](https://github.com/user-attachments/assets/63a19080-bd7e-419d-af64-9cccb90e4920)
  
 ●	Use genai.list_models() to list available models and verify connectivity.
 ●	Input: Google Generative AI library.
@@ -154,12 +144,10 @@ Activity 3.2: Print list of available models
 ●	Print the models to the console to confirm availability and proper API configuration.
 ●	Verifying available models ensures that the application can access the appropriate AI models from Google’s services. This step confirms the setup is correctly configured.
 
-
-
-
 Activity 3.3: Initialize the Google Generative AI model
 
- 
+![image](https://github.com/user-attachments/assets/32ad86c8-f25d-4202-83a6-c632dede3048)
+
 
 ●	Initialize the Google Generative AI model with desired parameters.
 ●	Set the model temperature and API key for generating varied responses.
@@ -172,8 +160,7 @@ Activity 3.3: Initialize the Google Generative AI model
 Milestone 4: Define Prompt Templates
 
 Activity 4.1: Create prompt template for differential diagnosis
-
- 
+![image](https://github.com/user-attachments/assets/30fdf3f8-f10e-40ff-9f8d-45444d09c646)
 
 ●	This activity involves defining a template for generating differential diagnosis lists. 
 ●	The template includes placeholders for patient symptoms, medical history, and test results, which will be filled in with actual data when making a request to the AI model.
@@ -181,15 +168,10 @@ Activity 4.1: Create prompt template for differential diagnosis
 ●	Creating prompt templates standardizes how requests are made to the AI model, ensuring consistent and accurate diagnostic support based on structured patient data.
 
 
-
-
-
 Milestone 5: Collect User Inputs
 
 Activity 5.1: Collect diagnostic support input from the user
-
- 
-
+![image](https://github.com/user-attachments/assets/b8e6c359-773b-4b0c-a1eb-52a230d4f9e9)
 
 ●	This activity involves creating a form in Streamlit for users to input patient symptoms, medical history, and test results. 
 ●	Create a form using st.form() to collect patient symptoms, medical history, and test results.
@@ -204,9 +186,7 @@ Activity 5.1: Collect diagnostic support input from the user
 Milestone 6: Generate AI Responses
 
 Activity 6.1: Generate a differential diagnosis list
-
-
- 
+![image](https://github.com/user-attachments/assets/7861fe5b-066a-4302-8a77-d18006240dfb)
 
 ●	This activity involves using the AI model to generate a list of possible diagnoses, that match the patient's diagnosis, disease stage, and treatment history based on the input data. 
 ●	Format the input data into the prompt template.
@@ -221,8 +201,7 @@ Milestone 7: Build Streamlit User Interface
 
 Activity 7.1: Create main Streamlit application title
 
-
- 
+![image](https://github.com/user-attachments/assets/d2e33735-2893-4188-ba7d-da76453b7700)
 
 ●	This step involves setting up the main title of the Streamlit application. 
 ●	Input: Streamlit UI configuration.
@@ -233,6 +212,8 @@ Activity 7.1: Create main Streamlit application title
 
 Activity 7.2: Implement diagnostic support interface
  
+![image](https://github.com/user-attachments/assets/8be47f49-ffca-4d5c-b6f7-ba03ab825b6b)
+
 
 ●	Display a form for collecting diagnostic support input from the user.
 ●	Show a loading spinner while the AI model processes the input.
@@ -243,14 +224,13 @@ Activity 7.2: Implement diagnostic support interface
 ●	Implementing the diagnostic support interface allows users to interact with the AI, inputting patient data and receiving diagnostic suggestions in a streamlined manner.
 
 
-
-
-
 Activity 7.3: Run the application
 
 streamlit run app.py
 
  
+![image](https://github.com/user-attachments/assets/cc8fe7a8-9cfb-4de3-bf75-fc943714ec88)
+
 
 ●	Input: Streamlit run command.
 ●	Process: Execute streamlit run app.py in the terminal.
@@ -259,28 +239,14 @@ streamlit run app.py
 
 Input 1
  
+![image](https://github.com/user-attachments/assets/85fb5933-3b27-4842-806d-245ed22965ab)
 
+![image](https://github.com/user-attachments/assets/5db17c41-6689-4a62-bd12-1b5dd1072fc2)
 
+ Input 2
+![image](https://github.com/user-attachments/assets/dc68fde1-10c9-4c76-96db-9d061b5964b2)
 
-
-
-
-
-
-
-
-
-
- 
-
-
-
-
-Input 2
-
-![image](https://github.com/user-attachments/assets/dba5f4c9-cf61-4c51-b31d-06a7f5c863de)
-
-
+![image](https://github.com/user-attachments/assets/258673b6-7b24-4642-9c76-21da51c8a19c)
 
 
 
